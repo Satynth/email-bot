@@ -1,0 +1,14 @@
+[project]
+name = "email-bot"
+version = "0.1.0"
+description = "Email monitoring bot with LLM-powered summaries"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "aiogram==3.17.0",
+    "imap-tools==1.9.0",
+    "beautifulsoup4==4.12.3",
+    "lxml==5.1.0",
+    "python-dotenv==1.0.1",
+    "requests==2.32.3",
+]
